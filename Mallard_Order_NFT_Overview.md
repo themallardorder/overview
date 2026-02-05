@@ -229,7 +229,7 @@ Key points from RG docs:
 - Staking app: https://stake.mallardorder.io/
 
 ### 8.2 Community and social
-- Discord: https://discord.gg/mallardorder
+- Discord: https://discord.gg/themallardorder
 - X (Mallard Order): https://x.com/MallardOrder
 
 ### 8.3 Market pages (Cardano)
@@ -356,3 +356,4 @@ A: A 6,500-supply utility NFT collection; official relic types include the Cup o
 - If you ingest Discord content, treat it as private unless you have explicit permission and a clear retention policy.
 
 End of file.
+
